@@ -23,11 +23,15 @@ NutriMane is a nutrition-only Android app built by merging the pieces the user a
 - The app source has been saved here as a zip so it can be built on a normal machine.
 - The UI is a first-pass GymMane-style redesign, not a pixel-for-pixel port of GymMane’s nutrition screen.
 
-## Build
+## Build the APK for free
+
+Push this repo to GitHub and the included workflow at `.github/workflows/build-apk.yml` builds the debug APK automatically on every push. Download it from the repo's **Actions** tab → click the finished run → **Artifacts**. No paid service needed.
+
+## Build locally
 
 You need:
 
-- Flutter 3.50+
+- Flutter 3.44.6 (pinned in `.fvmrc`)
 - Android SDK 36
 - Android NDK 28.2
 - Gradle 9.5
@@ -36,6 +40,7 @@ You need:
 Then run:
 
 ```bash
+cp .env.example .env
 flutter pub get
 dart run build_runner build
 flutter build apk --debug --flavor full
