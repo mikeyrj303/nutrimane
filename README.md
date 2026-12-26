@@ -17,10 +17,9 @@ NutriMane is a nutrition-only Android app built by merging the pieces the user a
 - Local encrypted Hive storage for meals, water, supplements, and favourites
 - Offline food cache and recent/favourite foods
 
-## What is not finished
+## Build status
 
-- The Android debug APK was not successfully built in this environment because the sandbox ran out of disk space while Gradle tried to download the Android NDK.
-- The app source has been saved here as a zip so it can be built on a normal machine.
+- The debug APK builds successfully with GitHub Actions and is attached to the [v1.0.0 release](https://github.com/mikeyrj303/nutrimane/releases/tag/v1.0.0).
 - The UI is a first-pass GymMane-style redesign, not a pixel-for-pixel port of GymMane’s nutrition screen.
 
 ## Build the APK for free
