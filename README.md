@@ -5,6 +5,11 @@ NutriMane is a nutrition-only Android app built by merging the pieces the user a
 - **OpenNutriTracker** — food search, barcode scanning, diary, trends, local favourites/cache, and Health Connect integration
 - **GymMane** — dark modern UI, animated water/protein vessels, supplements tracker, and protein profile
 
+![NutriMane home page](docs/screenshots/home.png)
+![NutriMane water, protein and supplements](docs/screenshots/home-details.png)
+
+*Screenshots are rendered from the real app code with the app's own theme and fonts — regenerate them with `flutter test --update-goldens test/screenshots_test.dart`.*
+
 ## What is included
 
 - Full Flutter/Dart source for the whole app
@@ -45,6 +50,15 @@ dart run build_runner build
 flutter build apk --debug --flavor full
 ```
 
+## Credits & Thanks
+
+NutriMane stands on the shoulders of two great open-source projects, and neither would exist without their authors. **Thank you!**
+
+- **[GymMane](https://github.com/InlitX/GymMane)** by [InlitX](https://github.com/InlitX) — the gorgeous dark UI language, the animated water and protein vessels, the supplements tracker and the protein profile card all come from GymMane's design. 💚
+- **[OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker)** by [simonoppowa](https://github.com/simonoppowa) — the entire nutrition engine: Open Food Facts search, barcode scanning, the meal diary, trends, encrypted local storage, and Health Connect integration. 🧡
+
+If NutriMane is useful to you, please give both original projects a star — they did the hard parts.
+
 ## License
 
-GPL-3.0, with attribution to the original GymMane and OpenNutriTracker authors.
+GPL-3.0, with attribution to the original GymMane and OpenNutriTracker authors. Both original projects are GPL-3.0, and this merge keeps that license.
